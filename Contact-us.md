@@ -1,3 +1,5 @@
+# Developer contact information
+
 To get in touch with the developers of the project you can leave an issue on the repository or email them with the following:
 
 **Pierce Burke**    : 1172440@students.wits.ac.za
