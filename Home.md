@@ -1,10 +1,12 @@
-Welcome to the ParkingSpaceApp wiki!
+# Parking Space App Wiki
 
-The goal of this project is to create an application which can be used to give guests and students a tool to easily see which parking spaces are available. 
+### What is the parking space app for?
 
-The program works by having cameras setup around the campus parking lots which give a permanent live stream of the parking lots. We then dissect the picture/live-stream into each individual parking bay (the boarders of the parking bays are marked by an admin in a web admin panel) which is fed to a classifier which decides if the parking bay is occupied or not. 
+The goal of this project is to create an application which can be used to give guests and students a tool to easily see which parking spaces are available around the different campuses. 
 
-This all updates a database which stores all the different parking spots information ,including if its occupied or not, which is then displayed to the user in an easily accessible way.
+The program works by having cameras setup around the campus parking lots which give a permanent live stream of the parking lots. We then dissect the picture/live-stream from the camera into each individual parking bay (the borders of the parking bays are marked by an admin in a web admin panel) which is fed into a classifier which decides if the parking bay is occupied or not. 
+
+This all updates a database which stores the different parking spots information ,including if its occupied or not, which is then displayed to the user in an easily accessible way.
 
 We also plan on adding the capability to record the statistics of the data gathered which can then be used to which ever way is seen fit.
 
