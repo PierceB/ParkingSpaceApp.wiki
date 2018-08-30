@@ -8,6 +8,6 @@ The purpose of the mobile app is to search for available parking space around Wi
 
 The web app will allow the administrator to crop images of the parking lot and feed them to the classifier. The classifier will then determine whether a car is present in the uniquely identified parking space or not and return 'yes' or 'no' to our database. 
 The mobile app will then fetch these details and display them for the user to see which parking spaces are available or not.
-We have also added google and facebook user login feature so that we may be able to restrict access to administors only.
+We have also added email, google+ and facebook user login feature so that we may be able to restrict access to administors only.
 
 The link to the web app is: http://sibulukhele.wixsite.com/witsparkingspace
