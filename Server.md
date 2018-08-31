@@ -1,4 +1,4 @@
-#Server
+# Server
 The server will be used to store data about the parking spaces available in all the parking lots. Admin must be able to retrieve this data from the server. The server will also send this data to the user mobile app so that the user can see where they can park. Along with this data, the server must store information about the administrators for security purposes.
 
 ## Database
@@ -54,7 +54,7 @@ This table stores a log of all parking spaces so that if an admin user wants to 
 * LOG_TIME: this stores the time when the log was recorded.
 * LOG_OPEN: this stores the number of open parking spaces.
 
-###UML Diagram
+### UML Diagram
 Here's a UML diagram with all the tables, columns and relationships among the tables.
 
 ![](https://github.com/PierceB/ParkingSpaceApp/blob/master/Database/dbfinaldiagram.png)
