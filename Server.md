@@ -40,10 +40,19 @@ This table stores information about the parking lots where this system will be i
 * LOT_PART_TIME: this is a boolean value that shows that part time students are allowed to park in the parking lot.
 
 ### Parking Space
-The Parking Space table is the to store each parking space after it has been evaluated by the classifier. This is where the user can find out whether a parking space is empty or taken.
+The Parking Space table is the to store each parking space after it has been evaluated by the classifier. This is where the user can find out whether a parking space is empty or taken. The columns that make up this table are:
+* PARK_ID: this is the primary key of the table.
+* LOT_ID: this shows which parking lot the space is found in.
+* PARK_COORD: this stores the coordinates of the parking space with respect to the parking lot.
+* PARK_IS_OPEN: this is a boolean value that shows whether the parking space is free or not.
 
 ### Parking Log
-This table stores a log of all parking spaces so that if an admin user wants to check the stats about a parking lot, they can just access this table.
+This table stores a log of all parking spaces so that if an admin user wants to check the stats about a parking lot, they can just access this table. The columns that make up this table are:
+* LOG_ID: this is the primary key of the table.
+* LOT_ID: this shows which parking lot that the log is linked to.
+* LOG_DATE: this stores the date when the log was recorded.
+* LOG_TIME: this stores the time when the log was recorded.
+* LOG_OPEN: this stores the number of open parking spaces.
 
 ###UML Diagram
 Here's a UML diagram with all the tables, columns and relationships among the tables.
