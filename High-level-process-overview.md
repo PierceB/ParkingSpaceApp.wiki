@@ -25,3 +25,6 @@ _Classifier_:
  - Process 7: The mobile app fetches the ParkingLot and ParkingSpot from the databases and displays the relevant information in a GUI for the user to find open parking spots.
 
 **Camera**: The camera provides a live feed of the parking lot to the server and to the web admin panel.
+
+The sequence of events for the above process: 
+![](https://github.com/PierceB/ParkingSpaceApp/blob/master/Diagrams/Sequence%20diagram%20for%20parking%20space%20app.png)
