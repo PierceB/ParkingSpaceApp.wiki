@@ -20,3 +20,12 @@ Controller:
 The PHP files that will be used to retrieve the necessary data from the server
 ### Client Server
 The mobile application does not communicate with other devices. It only communicates with the server when necessary. The server will always be on and ready to respond to requests.
+
+### Deployment 
+
+The entire system will deployed on multiple devices. 
+
+There will be the client access portal which will be on an android device, the web admin access portal which is a website hosted on the wits virtual machine, a mounted gopro camera and the Database and classifier will be located on the wits virtual machine. 
+
+Deployment view: 
+![](https://raw.githubusercontent.com/PierceB/ParkingSpaceApp/master/Diagrams/Deployment%20View.png)
