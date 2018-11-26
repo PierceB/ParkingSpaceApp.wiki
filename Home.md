@@ -1,5 +1,7 @@
 # Parking Space App Wiki
 
+![](https://github.com/PierceB/ParkingSpaceApp/blob/master/Diagrams/Final1.png)
+
 ### What is the parking space app for?
 
 The goal of this project is to create an application which can be used to give guests and students a tool to easily see which parking spaces are available around the different campuses. 
